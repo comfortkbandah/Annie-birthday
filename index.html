@@ -1,0 +1,146 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Happy Birthday Annie — Luxury Elegant</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Public+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --sky: #9bd9ff;
+      --pink: #ffb6d5;
+      --gold: #f3d6a3;
+      --lilac: #d7c2ff;
+      --pearl: #fffdfc;
+      --glass: rgba(255,255,255,0.08);
+      --glass-strong: rgba(255,255,255,0.14);
+      --text-dark: #10232b;
+    }*{box-sizing:border-box}
+html,body{height:100%;margin:0;font-family:'Public Sans',system-ui,Segoe UI,Roboto,'Helvetica Neue',Arial;color:var(--text-dark);background:#f6fbff;}
+
+body{
+  background: linear-gradient(120deg, #eaf8ff 0%, #fff0f6 30%, #fffaf0 60%, #f3f0ff 100%);
+  background-size: 600% 600%;
+  animation: bgShift 40s ease-in-out infinite;
+  display:flex;align-items:center;justify-content:center;padding:40px;
+  overflow:hidden;
+}
+@keyframes bgShift{
+  0%{background-position:0% 50%}
+  50%{background-position:100% 50%}
+  100%{background-position:0% 50%}
+}
+
+.wrap{width:min(980px,94vw);position:relative}
+.card{
+  position:relative;
+  border-radius:20px;
+  padding:42px 46px;
+  backdrop-filter: blur(8px) saturate(120%);
+  background: linear-gradient(180deg, rgba(255,255,255,0.42), rgba(255,255,255,0.18));
+  border:1px solid rgba(255,255,255,0.6);
+  box-shadow: 0 12px 40px rgba(3,24,40,0.12);
+  overflow:visible;
+  transform-origin:center;
+  transition:transform .45s cubic-bezier(.2,.9,.2,1);
+}
+.card:hover{transform: translateY(-6px) scale(1.01)}
+
+.frame{
+  position:absolute;inset:-8px;border-radius:26px;pointer-events:none;
+  background:linear-gradient(90deg,var(--sky),var(--pink),var(--gold),var(--lilac));
+  mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
+  padding:4px;
+  animation: frameGlow 20s linear infinite;
+  filter: blur(6px) saturate(120%);
+  z-index:0;
+}
+@keyframes frameGlow{
+  0%{transform:rotate(0deg)}
+  100%{transform:rotate(360deg)}
+}
+
+h1{
+  font-family:'Playfair Display', serif;
+  font-weight:700;font-size:44px;margin:0;color:var(--text-dark);
+  display:inline-block;position:relative;padding-right:14px;
+  opacity:0;transform:translateY(-18px);animation:enterTitle 1.5s ease forwards .2s;
+}
+@keyframes enterTitle{to{opacity:1;transform:translateY(0)}}
+
+.flicker{
+  position:absolute;left:6px;top:-26px;width:18px;height:50px;border-radius:12px;background:linear-gradient(180deg,rgba(255,230,180,0.95),rgba(255,200,120,0.92));
+  filter:blur(8px) opacity(.6);transform-origin:center;mix-blend-mode:screen;pointer-events:none;animation:candle 4.5s linear infinite;
+}
+@keyframes candle{0%{transform:scaleY(1);opacity:.9}50%{transform:scaleY(1.08);opacity:1}100%{transform:scaleY(1);opacity:.9}}
+
+.date{
+  margin-top:8px;font-weight:700;font-size:18px;color:var(--text-dark);
+  background:linear-gradient(90deg,var(--gold),var(--pink),var(--lilac));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;background-size:200% 200%;animation:dateShimmer 20s linear infinite;
+}
+@keyframes dateShimmer{0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%}}
+
+.messageBox{margin-top:20px;max-width:720px;font-size:16px;line-height:1.6;color:rgba(16,35,43,0.9);font-family:'Public Sans',sans-serif;text-align:center;}
+
+.particle{position:absolute;width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,0.9);box-shadow:0 0 6px rgba(255,255,255,0.9);pointer-events:none}
+.particle.small{width:3px;height:3px;box-shadow:none;opacity:.8}
+
+.footer{position:relative;margin-top:26px;font-size:14px;color:rgba(16,35,43,0.7);display:flex;gap:8px;align-items:center;justify-content:center}
+.signature{font-weight:700;background:linear-gradient(90deg,var(--pink),var(--gold),var(--lilac));-webkit-background-clip:text;-webkit-text-fill-color:transparent;position:relative}
+.signature::after{content:'';position:absolute;left:0;right:0;height:3px;border-radius:6px;background:linear-gradient(90deg,var(--lilac),var(--gold),var(--pink));bottom:-10px;filter:blur(8px);opacity:.9;transform-origin:left;animation:lineMove 10s linear infinite}
+@keyframes lineMove{0%{transform:translateX(-100%)}100%{transform:translateX(100%)}}
+
+@media (max-width:720px){h1{font-size:32px}.card{padding:28px}.messageBox{font-size:15px}}
+
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="frame"></div><div class="card" id="card">
+  <div style="position:relative;z-index:2">
+    <div class="flicker" aria-hidden="true" style="right:calc(50% - 70px)"></div>
+    <h1>Happy Birthday <span style="font-family:'Playfair Display',serif;color:var(--pearl)">Annie</span></h1>
+    <div class="date">24 October</div>
+
+    <div class="messageBox">
+      <p>May your heart glow with happiness as bright as the stars,<br>and may every moment of your day be as beautiful as your smile.</p>
+    </div>
+
+    <div class="footer">
+      <div>By</div>
+      <div class="signature">ComfortK</div>
+      <div style="opacity:.6">| Celebrate every moment🌈</div>
+    </div>
+  </div>
+</div>
+
+  </div>  <script>
+    const colors = ['rgba(255,255,255,0.95)','rgba(255,223,180,0.95)','rgba(219,190,255,0.95)','rgba(255,188,210,0.95)'];
+    function spawnParticles(){
+      const total = 12; // fewer, slower sparkles for elegance
+      for(let i=0;i<total;i++){
+        const p = document.createElement('div');
+        p.className = 'particle' + (Math.random()>0.6? ' small':'');
+        const size = Math.random()*8 + 3;
+        p.style.width = size+'px'; p.style.height = size+'px';
+        p.style.left = Math.random()*100 + 'vw';
+        p.style.top = (70 + Math.random()*40) + 'vh';
+        p.style.background = colors[Math.floor(Math.random()*colors.length)];
+        p.style.opacity = (0.3 + Math.random()*0.7);
+        p.style.transform = 'translateY(0)';
+        p.style.transition = 'transform ' + (18+Math.random()*14) + 's linear, opacity 10s ease-in-out';
+        document.body.appendChild(p);
+
+        setTimeout(()=>{
+          p.style.transform = 'translateY(-120vh) translateX(' + ((Math.random()-0.5)*20) + 'vw) rotate(' + (Math.random()*360) + 'deg)';
+          p.style.opacity = 0;
+          setTimeout(()=>p.remove(),20000);
+        }, 400 + Math.random()*2200);
+      }
+    }
+
+    spawnParticles();
+    setInterval(spawnParticles, 9000);
+  </script></body>
+</html>
